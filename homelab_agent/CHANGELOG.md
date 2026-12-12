@@ -1,3 +1,7 @@
+## 1.3.7
+
+- Agent 1.3.7, image Homelab Manager 1.6.5
+
 ## 1.3.5
 
 - Agent 1.3.5, image Homelab Manager 1.6.0
